@@ -30,3 +30,4 @@
 
 .scenario-step b{color:#4a5a30}.curriculum-framing p{color:#46573f}.padletbanner .eyebrow,.padletbanner p{color:#4a5262}.promptoutput .eyebrow{color:#4c5640}
 @media(max-width:700px){.clue-shell .evidencecard{min-height:0;padding:10px 11px}.clue-shell .evidencecard h4{margin:6px 0 0}.clue-shell .evidencecard>p{display:none}.clue-shell .cluereader{scroll-margin:12px}}
+@media(pointer:coarse){summary{padding:10px 0}.conceptpill summary{padding:10px 9px}}
